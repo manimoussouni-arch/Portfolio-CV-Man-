@@ -65,10 +65,10 @@ export default function App() {
         </div>
       </motion.div>
 
-      <div className="max-w-[1800px] mx-auto grid grid-cols-12 relative z-10 h-full">
+      <div className="flex flex-col lg:flex-row relative z-10 min-h-screen">
         
-        {/* SIDEBAR: Identity & Stats Haus */}
-        <aside className="col-span-12 lg:col-span-4 xl:col-span-3 p-6 md:p-10 border-b lg:border-b-0 lg:border-r border-luxe-border bg-black/60 backdrop-blur-3xl lg:sticky lg:top-0 lg:h-screen flex flex-col relative overflow-hidden group">
+        {/* SIDEBAR: Identity & Stats Haus Haus */}
+        <aside className="w-full lg:w-[320px] xl:w-[380px] p-6 md:p-8 xl:p-10 border-b lg:border-b-0 lg:border-r border-luxe-border bg-black/60 backdrop-blur-3xl lg:sticky lg:top-0 lg:h-screen flex flex-col relative overflow-hidden group shrink-0">
           <AbstractVisual className="top-[-100px] right-[-150px] text-luxe-accent/30 scale-150 rotate-12 group-hover:rotate-45 transition-transform duration-[20s]" />
           <AbstractVisual className="bottom-[-150px] left-[-150px] text-luxe-tertiary/20 scale-110" />
           
@@ -183,28 +183,28 @@ export default function App() {
         </div>
       </aside>
 
-        {/* MAIN: Journey & Excellence Haus */}
-        <main className="col-span-12 lg:col-span-8 xl:col-span-9 p-6 md:p-14 lg:p-24 relative bg-gradient-to-br from-black/20 via-transparent to-black/20 overflow-hidden">
+        {/* MAIN: Journey & Excellence Haus Haus */}
+        <main className="flex-1 p-6 lg:pl-6 lg:pr-12 lg:py-16 xl:pl-8 xl:pr-20 relative bg-gradient-to-br from-black/20 via-transparent to-black/20 overflow-hidden">
           <AbstractVisual className="top-1/4 right-[-200px] text-luxe-accent/10 scale-[2] blur-sm" />
           <AbstractVisual className="bottom-[-100px] left-[-200px] text-luxe-secondary/20 scale-150 rotate-45" />
           
-          <header className="mb-48 relative z-10 font-sans">
-            <div className="absolute -left-20 -top-32 text-[18vw] font-display font-black text-white/[0.015] select-none pointer-events-none uppercase tracking-tighter whitespace-nowrap overflow-hidden max-w-[100vw]">
+          <header className="mb-32 relative z-10 font-sans">
+            <div className="absolute -left-10 top-[-100px] text-[18vw] font-display font-black text-white/[0.012] select-none pointer-events-none uppercase tracking-tighter whitespace-nowrap">
               EXCEL
             </div>
             <motion.div 
               initial={{ opacity: 0, x: 20 }} 
               animate={{ opacity: 1, x: 0 }}
-              className="flex items-center gap-4 mb-10"
+              className="flex items-center gap-4 mb-8"
             >
-              <div className="h-px w-24 bg-luxe-accent"></div>
+              <div className="h-px w-16 bg-luxe-accent"></div>
               <p className="text-xs font-display font-bold uppercase tracking-[0.8em] text-luxe-accent">Manifesto</p>
             </motion.div>
             <motion.p 
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 1, delay: 0.2 }}
-              className="text-4xl md:text-6xl font-serif italic font-light leading-[1.1] text-white/95 max-w-4xl"
+              className="text-3xl md:text-5xl lg:text-6xl font-serif italic font-light leading-[1.1] text-white/95 max-w-5xl"
             >
               {cvData.profile}
             </motion.p>
@@ -223,27 +223,27 @@ export default function App() {
               <span className="text-lg tracking-[0.5em] text-luxe-muted italic">/ 01</span>
             </div>
             
-            <div className="space-y-40">
+            <div className="space-y-32">
               {cvData.experience.map((exp, i) => (
-                <div key={i} className="grid grid-cols-1 md:grid-cols-12 gap-12 group relative max-w-6xl">
+                <div key={i} className="grid grid-cols-1 md:grid-cols-12 gap-8 group relative">
                   <div className="md:col-span-3">
                     <div className="sticky top-24 space-y-4">
-                      <span className="text-[11px] font-display font-black text-luxe-muted uppercase tracking-[0.5em] group-hover:text-luxe-accent transition-colors block">
+                      <span className="text-[10px] font-display font-black text-luxe-muted uppercase tracking-[0.5em] group-hover:text-luxe-accent transition-colors block">
                         {exp.period}
                       </span>
-                      <div className="w-12 h-px bg-white/10 group-hover:w-full group-hover:bg-luxe-accent/50 transition-all duration-700"></div>
+                      <div className="w-10 h-px bg-white/10 group-hover:w-full group-hover:bg-luxe-accent/50 transition-all duration-700"></div>
                     </div>
                   </div>
-                  <div className="md:col-span-9 relative p-10 bg-white/[0.015] border border-white/5 rounded-[2rem] hover:bg-white/[0.03] transition-all duration-500 backdrop-blur-sm group/card">
+                  <div className="md:col-span-9 relative p-8 bg-white/[0.015] border border-white/5 rounded-[1.5rem] hover:bg-white/[0.03] transition-all duration-500 backdrop-blur-sm group/card">
                     <AbstractVisual className="top-0 right-0 opacity-0 group-hover/card:opacity-10 transition-opacity scale-50" />
-                    <h3 className="text-4xl xl:text-5xl font-display font-bold italic tracking-tighter mb-4 group-hover/card:translate-x-2 transition-transform duration-500">
+                    <h3 className="text-3xl lg:text-4xl xl:text-5xl font-display font-bold italic tracking-tighter mb-4 group-hover/card:translate-x-2 transition-transform duration-500">
                       {exp.title}
                     </h3>
-                    <p className="text-luxe-accent font-black uppercase tracking-[0.3em] text-[11px] mb-10">{exp.company}</p>
-                    <ul className="space-y-6 max-w-2xl">
+                    <p className="text-luxe-accent font-black uppercase tracking-[0.3em] text-[10px] mb-8">{exp.company}</p>
+                    <ul className="space-y-4">
                       {exp.description.map((bullet, idx) => (
-                        <li key={idx} className="flex gap-6 text-luxe-ink/80 leading-relaxed text-base xl:text-xl font-light hover:text-white transition-all">
-                          <span className="text-luxe-secondary mt-1.5 opacity-60 font-mono text-xs">0{idx + 1}</span>
+                        <li key={idx} className="flex gap-4 text-luxe-ink/80 leading-relaxed text-sm xl:text-lg font-light hover:text-white transition-all">
+                          <span className="text-luxe-secondary mt-1 opacity-60 font-mono text-[10px]">0{idx + 1}</span>
                           <span>{bullet}</span>
                         </li>
                       ))}
@@ -310,21 +310,25 @@ export default function App() {
                   </motion.div>
                 ))}
                 
-                {/* Academic Excellence Highlight Haus */}
-                <div className="p-10 bg-gradient-to-r from-luxe-accent/20 to-transparent border border-luxe-accent/30 rounded-[2.5rem] flex items-center justify-between group relative overflow-hidden">
-                  <div className="absolute inset-0 bg-white/5 translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>
+                {/* Academic Excellence Highlight Haus Haus */}
+                <div className="p-6 md:p-8 bg-black/40 border border-luxe-accent/30 rounded-3xl flex flex-wrap items-center justify-between gap-8 group relative overflow-visible">
+                  <div className="absolute inset-0 bg-luxe-accent/5 rounded-3xl"></div>
                   <div className="flex items-center gap-6 relative z-10">
-                    <div className="w-16 h-16 bg-luxe-accent rounded-2xl flex items-center justify-center text-black shadow-[0_0_30px_rgba(255,77,0,0.4)]">
-                      <Award size={32} />
+                    <div className="w-12 h-12 bg-luxe-accent rounded-xl flex items-center justify-center text-black shadow-[0_0_20px_rgba(255,77,0,0.3)] shrink-0">
+                      <Award size={24} />
                     </div>
                     <div>
-                      <p className="text-xs font-black uppercase tracking-[0.4em]">Baccalauréat Excellence</p>
-                      <p className="text-lg italic font-serif text-white/90">Grand Oral: <span className="text-luxe-accent font-bold">20/20</span></p>
+                      <p className="text-[10px] font-black uppercase tracking-[0.4em] text-luxe-accent mb-1">Cursus Excellence</p>
+                      <h4 className="text-xl md:text-2xl font-display font-bold text-white tracking-tight">Baccalauréat Mention TB</h4>
+                      <p className="text-xs md:text-sm italic font-serif text-white/50">Spécialité Droit & Grands Enjeux</p>
                     </div>
                   </div>
-                  <div className="text-right relative z-10">
-                    <p className="text-4xl font-display font-black text-luxe-accent">15,85</p>
-                    <p className="text-[9px] font-bold uppercase tracking-widest opacity-40">Moyenne Générale</p>
+                  <div className="flex flex-col items-start md:items-end relative z-10 shrink-0 border-l border-white/10 pl-6 md:pl-0">
+                    <div className="flex items-baseline gap-2">
+                       <span className="text-[10px] font-black uppercase tracking-[0.2em] opacity-40">Moyenne</span>
+                       <p className="text-5xl md:text-7xl font-display font-black text-luxe-accent leading-none">15,85</p>
+                    </div>
+                    <p className="text-[10px] italic text-luxe-accent/60 mt-2 font-serif font-black uppercase tracking-widest">/ 20</p>
                   </div>
                 </div>
               </div>
@@ -333,11 +337,11 @@ export default function App() {
 
           {/* Artistic Vision Quote Section (New to fill space) Haus */}
           <section className="mb-48 relative z-10 py-32 border-y border-white/5">
-            <div className="max-w-4xl mx-auto space-y-12">
+            <div className="space-y-12">
                <h2 className="font-display text-4xl font-black uppercase flex items-center gap-6 opacity-30">
                 Vision <div className="h-px w-24 bg-white/10"></div>
               </h2>
-              <p className="text-5xl md:text-7xl font-serif italic text-luxe-secondary leading-tight">
+              <p className="text-5xl md:text-7xl font-serif italic text-luxe-secondary leading-tight max-w-6xl">
                 "L'excellence n'est pas un acte, mais une habitude. Chaque pixel, chaque brief, chaque mouvement est une opportunité de précision."
               </p>
               <div className="flex gap-4">
