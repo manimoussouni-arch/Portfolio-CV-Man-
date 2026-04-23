@@ -3,82 +3,95 @@ import { CVData } from "./types";
 export const cvData: CVData = {
   name: "MANÎ MOUSSOUNI",
   title: "CANDIDAT ALTERNANCE · ÉTUDIANT LICENCE ÉCO & MANAGEMENT INTERNATIONAL",
-  profile: "Habitué aux fortes affluences (500-2000 pers). Fiable, ponctuel, et disponible immédiatement. Profil hybride Tech · Luxe · Sport. Passionné par l'excellence opérationnelle, du nautisme de prestige au développement web freelance. Une discipline quotidienne forgée par 6 ans de danse et une progression fulgurante en escalade.",
+  profile: "Habitué aux environnements à haute pression et aux fortes affluences (500-2000 pers), je cultive une rigueur absolue héritée du nautisme de prestige. Ma formation académique internationale s'allie à une expertise technique en développement web et une discipline athlétique de haut niveau. Mon objectif : fusionner l'excellence du service de luxe avec l'agilité des technologies modernes pour créer des expériences utilisateur uniques et performantes. Disponible immédiatement pour relever de nouveaux défis stratégiques.",
   experience: [
     {
-      title: "Développeur Web Freelance",
-      company: "Auto-entrepreneur",
+      title: "Développeur Web Full-Stack Freelance",
+      company: "Indépendant · Auto-entrepreneur",
       period: "2022 — Présent",
       description: [
-        "Généré +1 500€ de bénéfice initial dès les premières missions.",
-        "Conception de sites web sur-mesure et gestion de projet de A à Z.",
-        "Digitalisation de TPE locales avec une autonomie totale et sens des responsabilités."
+        "Génération de +1 500€ de CA initial par l'acquisition directe de clients et la fidélisation.",
+        "Architecture de solutions web complexes (React, Node.js) avec une approche centrée sur l'utilisateur.",
+        "Accompagnement stratégique pour la digitalisation de TPE locales : de la conception UI/UX au déploiement.",
+        "Optimisation du SEO et des performances pour garantir un ROI maximal aux partenaires."
       ]
     },
     {
-      title: "Conciergerie Var Méditerranée",
-      company: "Gestion locations de bateaux | Hyères",
-      period: "2 saisons été",
+      title: "Gestionnaire Logistique & Accueil Luxe",
+      company: "Conciergerie Var Méditerranée · Hyères",
+      period: "2022 — En cours",
       description: [
-        "Accueil clientèle internationale, gestion locations journalière et hebdomadaire.",
-        "Briefing sécurité et règles de navigation, préparation de 4-5 catamarans par jour.",
-        "Travail en saison à rythme soutenu avec tolérance zéro à l'erreur."
+        "Coordination de la flotte de catamarans pour une clientèle internationale exigeante.",
+        "Maîtrise des protocoles de sécurité maritime et briefing technique multilingue personnalisé.",
+        "Gestion opérationnelle des flux de location journaliers sous haute contrainte temporelle.",
+        "Optimisation de la satisfaction client via un service personnalisé et une réactivité constante."
       ]
     },
     {
-      title: "Paillotes Sanary-sur-Mer",
-      company: "Installation et démontage plage",
-      period: "2 semaines (Intensif)",
+      title: "Opérateur Logistique de Plage",
+      company: "Paillotes Sanary-sur-Mer",
+      period: "Saisons 2022 — 2023",
       description: [
-        "Installation/démontage quotidien : 100+ transats, parasols métalliques lourds.",
-        "Endurance physique extrême sur cadence soutenue matin et soir."
+        "Mise en place infrastructurelle massive : gestion de 100+ équipements lourds par session.",
+        "Maintenance préventive des installations et coordination logistique en équipe réduite.",
+        "Endurance physique et mentale éprouvée lors de pics d'activité intense en plein été."
       ]
     }
   ],
   leadership: [
     {
-      title: "Animation & Événementiel",
-      company: "Directeur BAFA + Staff événements majeurs",
+      title: "Direction & Animation Événementielle",
+      company: "Organismes BAFA & Collectivités",
       period: "2022 — 2024",
       description: [
-        "Encadrement BAFA : jusqu'à 120 enfants par semaine en centre de vacances.",
-        "Staff 6+ événements : Mondial Breakin' (x2), Festival Arts Urbains, Journée UNICEF.",
-        "Gestion flux public, coordination équipe et stages danse enfants 8-12 ans."
+        "Pilotage d'équipes pluridisciplinaires pour l'encadrement de 120+ jeunes par session.",
+        "Coordination logistique sur des événements d'envergure : Mondial Breakin', Festival des Arts Urbains.",
+        "Conception de programmes pédagogiques innovants intégrant les arts de rue et le sport.",
+        "Gestion de partenariats institutionnels et animation de la vie collective."
       ]
     }
   ],
   performance: [
     {
-      title: "Danse Hip-hop, Popping, Dancehall",
-      company: "6 ans de pratique · 30 scènes",
+      title: "Artiste Interprète · Danse Urbaine",
+      company: "6 ans de pratique intensive · Scènes Nationales",
       period: "2018 — Présent",
       description: [
-        "30 scènes de représentation (publics 500-2000 personnes), 20 concours chorégraphiques.",
-        "3 battles solo, aisance scénique totale et maîtrise de la gestion du trac."
+        "Performance live devant des jauges allant jusqu'à 2000 spectateurs.",
+        "Collaboration avec des chorégraphes de renom pour 30+ créations originales.",
+        "Maîtrise de la présence scénique, du langage corporel et de la communication non-verbale.",
+        "Compétitions nationales (Battles) exigeant une créativité instantanée sous pression."
       ]
     },
     {
-      title: "Escalade & Natation",
-      company: "Progression 3B → 6A en 1 an",
+      title: "Athlète Multisport · Escalade & Natation",
+      company: "Performance & Discipline",
       period: "Quotidien",
       description: [
-        "Entraînement régulier en autonomie : persévérance, discipline et bonne condition physique.",
-        "Endurance physique extrême certifiée par une pratique multisport intensive."
+        "Progression technique rapide en bloc et voie : de 3B à 6A en un cycle annuel.",
+        "Analyse de trajectoire et résolution de problèmes complexes en situation d'effort.",
+        "Condition physique optimale maintenue par un entraînement rigoureux et scientifique."
       ]
     }
   ],
   education: [
     {
       title: "Licence Économie & Management International",
-      company: "Parcours 100% anglais — Niveau C1",
-      period: "2024 — En cours",
-      description: []
+      company: "Parcours Global – 100% Anglais (Niveau C1)",
+      period: "2025 — 2026",
+      description: [
+        "Spécialisation en management opérationnel et économie numérique.",
+        "Projets collaboratifs en milieu interculturel et analyse de marchés globaux."
+      ]
     },
     {
-      title: "Baccalauréat Mention Bien",
-      company: "SES (18/20) · Grand Oral (20/20)",
-      period: "2024",
-      description: ["Moyenne générale : 15,85/20"]
+      title: "Baccalauréat Général · Mention Bien",
+      company: "Spécialités SES & Langues",
+      period: "2024 — 2025",
+      description: [
+        "Grand Oral : 20/20 · Expertise en argumentation et prise de parole publique.",
+        "Moyenne générale solide reflétant une polyvalence disciplinaire (15,85/20)."
+      ]
     }
   ],
   languages: [
@@ -105,7 +118,7 @@ export const cvData: CVData = {
   contact: {
     phone: "06 46 98 66 89",
     email: "manimousssouni@gmail.com",
-    linkedin: "linkedin.com/in/manimoussouni",
+    linkedin: "www.linkedin.com/in/manî-moussouni-5b196b307/",
     location: "Sanary-sur-Mer / Aix-en-Provence"
   }
 };
