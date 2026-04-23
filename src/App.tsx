@@ -65,44 +65,45 @@ export default function App() {
         </div>
       </motion.div>
 
-      <div className="max-w-[1800px] mx-auto grid grid-cols-12 relative z-10">
+      <div className="max-w-[1800px] mx-auto grid grid-cols-12 relative z-10 h-full">
         
         {/* SIDEBAR: Identity & Stats Haus */}
-        <aside className="col-span-12 lg:col-span-4 p-8 md:p-14 border-b lg:border-b-0 lg:border-r border-luxe-border bg-black/60 backdrop-blur-3xl lg:sticky lg:top-0 lg:h-screen flex flex-col justify-between relative overflow-hidden group">
+        <aside className="col-span-12 lg:col-span-4 xl:col-span-3 p-6 md:p-10 border-b lg:border-b-0 lg:border-r border-luxe-border bg-black/60 backdrop-blur-3xl lg:sticky lg:top-0 lg:h-screen flex flex-col relative overflow-hidden group">
           <AbstractVisual className="top-[-100px] right-[-150px] text-luxe-accent/30 scale-150 rotate-12 group-hover:rotate-45 transition-transform duration-[20s]" />
           <AbstractVisual className="bottom-[-150px] left-[-150px] text-luxe-tertiary/20 scale-110" />
           
-          <div className="relative z-10 overflow-y-auto custom-scrollbar pr-4">
-            <motion.div 
-              initial={{ opacity: 0, scale: 0.8 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8, ease: "circOut" }}
-              className="mb-12"
-            >
-              <div className="flex items-center gap-3 mb-6">
-                <Zap className="text-luxe-accent animate-pulse" size={18} />
-                <span className="font-display font-bold uppercase tracking-[0.4em] text-[10px] text-luxe-accent">Professional Identity Matrix</span>
-              </div>
-              <h1 className="font-display text-7xl md:text-[8rem] font-extrabold leading-[0.75] tracking-tighter uppercase break-words mb-8">
-                {firstName}
-                <span className="block text-transparent [-webkit-text-stroke:1.5px_#ff4d00] hover:text-luxe-accent transition-all duration-700 cursor-default">
-                  {lastName}
-                </span>
-              </h1>
-              {/* LinkedIn under Hero Haus */}
-              <motion.a 
-                href={`https://${cvData.contact.linkedin}`}
-                target="_blank"
-                rel="noreferrer"
-                whileHover={{ scale: 1.02 }}
-                className="inline-flex items-center gap-4 px-6 py-3 bg-luxe-accent/10 border border-luxe-accent/30 rounded-xl group/link hover:bg-luxe-accent hover:text-black transition-all duration-500"
+          <div className="relative z-10 flex flex-col h-full overflow-hidden">
+            <div className="flex-1 overflow-y-auto custom-scrollbar pr-4 py-4 space-y-16">
+              <motion.div 
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.8, ease: "circOut" }}
+                className="mb-8"
               >
-                <Linkedin size={20} className="group-hover/link:rotate-12 transition-transform" />
-                <span className="text-[10px] font-black uppercase tracking-[0.3em]">Network Connection</span>
-              </motion.a>
-            </motion.div>
+                <div className="flex items-center gap-3 mb-6">
+                  <Zap className="text-luxe-accent animate-pulse" size={16} />
+                  <span className="font-display font-bold uppercase tracking-[0.4em] text-[9px] text-luxe-accent">Strategic Identity Matrix</span>
+                </div>
+                <h1 className="font-display text-5xl xl:text-7xl font-extrabold leading-[0.8] tracking-tighter uppercase break-words mb-8">
+                  {firstName}
+                  <span className="block text-transparent [-webkit-text-stroke:1.5px_#ff4d00] hover:text-luxe-accent transition-all duration-700 cursor-default">
+                    {lastName}
+                  </span>
+                </h1>
+                {/* LinkedIn under Hero Haus */}
+                <motion.a 
+                  href={`https://${cvData.contact.linkedin}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  whileHover={{ scale: 1.02 }}
+                  className="inline-flex items-center gap-4 px-4 py-2 bg-luxe-accent/10 border border-luxe-accent/30 rounded-xl group/link hover:bg-luxe-accent hover:text-black transition-all duration-500"
+                >
+                  <Linkedin size={18} className="group-hover/link:rotate-12 transition-transform" />
+                  <span className="text-[9px] font-black uppercase tracking-[0.3em]">Network Connection</span>
+                </motion.a>
+              </motion.div>
 
-            <div className="space-y-24">
+              <div className="space-y-20 pb-12">
               {/* Contact Block Haus Haus */}
               <section className="p-10 bg-white/5 border border-white/10 rounded-3xl backdrop-blur-md relative overflow-hidden">
                 <div className="absolute top-0 right-0 p-4 opacity-5">
@@ -174,20 +175,21 @@ export default function App() {
               </section>
             </div>
           </div>
+        </div>
 
-          <div className="mt-12 pt-6 border-t border-white/5 text-[10px] uppercase tracking-[0.4em] text-luxe-muted/40 flex justify-between items-center relative z-10">
-            <span className="italic">Creative Architect &copy; 2025</span>
-            <Globe size={14} className="hover:text-luxe-accent transition-colors cursor-pointer animate-spin-slow" />
-          </div>
-        </aside>
+        <div className="mt-4 pt-4 border-t border-white/5 text-[9px] uppercase tracking-[0.4em] text-luxe-muted/40 flex justify-between items-center relative z-10 shrink-0">
+          <span className="italic">Architect &copy; 2025</span>
+          <Globe size={12} className="hover:text-luxe-accent transition-colors" />
+        </div>
+      </aside>
 
         {/* MAIN: Journey & Excellence Haus */}
-        <main className="col-span-12 lg:col-span-8 p-6 md:p-14 lg:p-24 relative bg-gradient-to-br from-black/20 via-transparent to-black/20 overflow-hidden">
+        <main className="col-span-12 lg:col-span-8 xl:col-span-9 p-6 md:p-14 lg:p-24 relative bg-gradient-to-br from-black/20 via-transparent to-black/20 overflow-hidden">
           <AbstractVisual className="top-1/4 right-[-200px] text-luxe-accent/10 scale-[2] blur-sm" />
           <AbstractVisual className="bottom-[-100px] left-[-200px] text-luxe-secondary/20 scale-150 rotate-45" />
           
           <header className="mb-48 relative z-10 font-sans">
-            <div className="absolute -left-28 -top-32 text-[28rem] lg:text-[32rem] font-display font-black text-white/[0.015] select-none pointer-events-none uppercase tracking-tighter whitespace-nowrap">
+            <div className="absolute -left-20 -top-32 text-[18vw] font-display font-black text-white/[0.015] select-none pointer-events-none uppercase tracking-tighter whitespace-nowrap overflow-hidden max-w-[100vw]">
               EXCEL
             </div>
             <motion.div 
@@ -223,9 +225,9 @@ export default function App() {
             
             <div className="space-y-40">
               {cvData.experience.map((exp, i) => (
-                <div key={i} className="grid grid-cols-1 md:grid-cols-12 gap-12 group relative">
+                <div key={i} className="grid grid-cols-1 md:grid-cols-12 gap-12 group relative max-w-6xl">
                   <div className="md:col-span-3">
-                    <div className="sticky top-12 space-y-4">
+                    <div className="sticky top-24 space-y-4">
                       <span className="text-[11px] font-display font-black text-luxe-muted uppercase tracking-[0.5em] group-hover:text-luxe-accent transition-colors block">
                         {exp.period}
                       </span>
@@ -234,13 +236,13 @@ export default function App() {
                   </div>
                   <div className="md:col-span-9 relative p-10 bg-white/[0.015] border border-white/5 rounded-[2rem] hover:bg-white/[0.03] transition-all duration-500 backdrop-blur-sm group/card">
                     <AbstractVisual className="top-0 right-0 opacity-0 group-hover/card:opacity-10 transition-opacity scale-50" />
-                    <h3 className="text-4xl md:text-5xl font-display font-bold italic tracking-tighter mb-4 group-hover/card:translate-x-2 transition-transform duration-500">
+                    <h3 className="text-4xl xl:text-5xl font-display font-bold italic tracking-tighter mb-4 group-hover/card:translate-x-2 transition-transform duration-500">
                       {exp.title}
                     </h3>
                     <p className="text-luxe-accent font-black uppercase tracking-[0.3em] text-[11px] mb-10">{exp.company}</p>
-                    <ul className="space-y-6 max-w-3xl">
+                    <ul className="space-y-6 max-w-2xl">
                       {exp.description.map((bullet, idx) => (
-                        <li key={idx} className="flex gap-6 text-luxe-ink/80 leading-relaxed text-base md:text-xl font-light hover:text-white transition-all">
+                        <li key={idx} className="flex gap-6 text-luxe-ink/80 leading-relaxed text-base xl:text-xl font-light hover:text-white transition-all">
                           <span className="text-luxe-secondary mt-1.5 opacity-60 font-mono text-xs">0{idx + 1}</span>
                           <span>{bullet}</span>
                         </li>
